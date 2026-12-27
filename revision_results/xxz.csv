@@ -1,0 +1,9 @@
+N,eps,open,sub,exactK,nstar_full,nstar_sub,K,stop
+6,0.0,False,1024,183,34,34,400,kmax
+6,0.0,True,1024,,34,35,400,kmax
+6,0.5,False,2046,825,372,74,400,kmax
+6,0.5,True,2046,,,74,400,kmax
+7,0.0,False,4095,,,53,400,kmax
+7,0.0,True,4095,,,52,400,kmax
+7,0.5,False,8190,,,77,400,kmax
+7,0.5,True,8190,,,77,400,kmax

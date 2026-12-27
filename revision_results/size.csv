@@ -1,0 +1,15 @@
+N,site,open,sub,nstar,K,stop
+4,2,False,56,,39,exhausted
+4,2,True,56,,56,kmax
+6,2,False,220,158,220,kmax
+6,2,True,220,,220,kmax
+8,2,False,560,381,400,kmax
+8,2,True,560,,400,kmax
+10,2,False,1140,268,400,kmax
+10,2,True,1140,,400,kmax
+12,2,False,2024,,400,kmax
+12,2,True,2024,,400,kmax
+16,2,False,4960,,400,kmax
+16,2,True,4960,,400,kmax
+20,2,False,9880,,400,kmax
+20,2,True,9880,,400,kmax

@@ -1,0 +1,41 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: KrylovOpen
+configfile: pyproject.toml
+testpaths: tests
+plugins: platformdirs-4.13.5, anyio-4.15.1
+collecting ... collected 30 items
+
+tests/test_core.py::test_superoperator_matches_direct_action PASSED      [  3%]
+tests/test_core.py::test_identity_is_conserved PASSED                    [  6%]
+tests/test_core.py::test_closed_system_reduces_to_lanczos PASSED         [ 10%]
+tests/test_core.py::test_integrable_krylov_escape_is_detected PASSED     [ 13%]
+tests/test_core.py::test_biorthogonality_and_tridiagonal_form PASSED     [ 16%]
+tests/test_core.py::test_paper_property_abs_b_equals_c PASSED            [ 20%]
+tests/test_core.py::test_krylov_dynamics_matches_direct_evolution PASSED [ 23%]
+tests/test_core.py::test_closed_probability_conserved PASSED             [ 26%]
+tests/test_core.py::test_without_reorth_biorthogonality_is_lost PASSED   [ 30%]
+tests/test_core.py::test_escape_detector_counts_true_dimension PASSED    [ 33%]
+tests/test_core.py::test_sensitivity_horizon_separates_regimes PASSED    [ 36%]
+tests/test_core.py::test_krylov_probability_vs_physical_norm PASSED      [ 40%]
+tests/test_core.py::test_xxz_model_symmetries PASSED                     [ 43%]
+tests/test_core.py::test_structural_support_is_symmetry_sector PASSED    [ 46%]
+tests/test_core.py::test_reliability_time PASSED                         [ 50%]
+tests/test_highprec.py::test_dd_arithmetic_against_exact_rationals PASSED [ 53%]
+tests/test_highprec.py::test_dd_lanczos_matches_double_where_double_is_reliable PASSED [ 56%]
+tests/test_highprec.py::test_dd_recovers_exact_krylov_dimension_where_double_escapes PASSED [ 60%]
+tests/test_highprec.py::test_dd_extends_reliability_horizon PASSED       [ 63%]
+tests/test_highprec.py::test_horizon_is_conservative_against_dd_reference PASSED [ 66%]
+tests/test_revision.py::test_left_exhaustion_is_not_reported_as_exhaustion PASSED [ 70%]
+tests/test_revision.py::test_left_exhaustion_autocorrelation_exact_operator_not PASSED [ 73%]
+tests/test_revision.py::test_serious_breakdown_still_reported PASSED     [ 76%]
+tests/test_revision.py::test_pauli_subspace_tfim_and_xxz PASSED          [ 80%]
+tests/test_revision.py::test_restriction_removes_escape PASSED           [ 83%]
+tests/test_revision.py::test_operator_error_bound_and_step_noise PASSED  [ 86%]
+tests/test_syk.py::test_majorana_algebra PASSED                          [ 90%]
+tests/test_syk.py::test_nhsyk_structure PASSED                           [ 93%]
+tests/test_syk.py::test_tfd_normalised_and_in_diagonal_span PASSED       [ 96%]
+tests/test_syk.py::test_integrable_nhsyk_escape_fixed_by_double_double PASSED [100%]
+
+============================= 30 passed in 47.07s ==============================

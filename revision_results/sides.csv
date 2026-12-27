@@ -1,0 +1,8 @@
+case,dim,right_left,K,stop
+TFIM int N=4 sub,56,"(56, 56)",56,kmax
+TFIM int N=5 sub,120,"(120, 120)",120,kmax
+TFIM cha N=4 sub,255,"(255, 255)",255,kmax
+one-way damping TFIM cha N=2,16,"(16, 15)",15,left_exhausted
+one-way damping TFIM cha N=3,64,"(64, 63)",64,kmax
+one-way damping TFIM cha N=4,256,"(256, 256)",256,kmax
+damped qubit H=0,4,"(2, 1)",1,left_exhausted

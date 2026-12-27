@@ -1,0 +1,11 @@
+start,g,exactK,eigvec_cond,K,stop,nstar
+random,0.0,100,1e+00,100,exhausted,
+random,0.1,100,2e+04,100,exhausted,
+random,0.2,100,4e+08,142,escape,91
+random,0.3,100,8e+12,100,exhausted,96
+random,0.5,100,5e+21,300,kmax,89
+middle site,0.0,100,1e+00,100,exhausted,
+middle site,0.1,100,2e+04,100,exhausted,
+middle site,0.2,100,4e+08,100,exhausted,98
+middle site,0.3,100,8e+12,100,exhausted,39
+middle site,0.5,100,4e+21,37,escape,22

@@ -1,0 +1,9 @@
+# KrylovOpen 0.2.0
+double precision : K = 58 (escape)
+reliability horizon n* (double)        = 30
+reliability horizon n* (double-double) = 50
+t =   0.0   K(t) =    0.000
+t =   5.0   K(t) =   14.891
+t =  10.0   K(t) =   10.894
+t =  15.0   K(t) =    4.537
+t =  20.0   K(t) =    2.227

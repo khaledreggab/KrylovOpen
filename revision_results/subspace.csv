@@ -1,0 +1,9 @@
+N,open,full,sub,nstar,K,stop
+4,False,256,56,,39,exhausted
+4,True,256,56,,56,kmax
+5,False,1024,120,89,120,kmax
+5,True,1024,120,,120,kmax
+6,False,4096,792,124,700,kmax
+6,True,4096,792,,700,kmax
+7,False,16384,2002,141,700,kmax
+7,True,16384,2002,279,700,kmax
